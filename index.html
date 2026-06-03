@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hero Corp Agent</title>
+    <style>
+      :root { color-scheme: light dark; }
+      html, body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      }
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        padding: 2rem;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: #f8fafc;
+        text-align: center;
+      }
+      h1 { margin: 0; font-size: 2rem; }
+      p { margin: 0; opacity: 0.75; max-width: 32rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Hero Corp Agent</h1>
+    <p>Tap the widget to start a voice conversation.</p>
+
+    <elevenlabs-convai agent-id="agent_3401kt4hfs45f0pvj2gf2fxdwyxy"></elevenlabs-convai>
+    <script src="https://elevenlabs.io/convai-widget/index.js" async type="text/javascript"></script>
+  </body>
+</html>
